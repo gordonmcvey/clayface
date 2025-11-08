@@ -1,0 +1,21 @@
+{
+    "name": "gordonmcvey/clayface",
+    "description": "Facade for DTOs that allow for them to be handled as if they were mutable",
+    "type": "library",
+    "license": "Apache-2.0",
+    "autoload": {
+        "psr-4": {
+            "gordonmcvey\\clayface\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Gordon McVey",
+            "email": "grj.mcvey@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "php": ">=8.3"
+    }
+}
