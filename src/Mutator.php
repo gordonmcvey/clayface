@@ -60,6 +60,7 @@ abstract class Mutator implements \JsonSerializable
     public function __get(string $name): mixed
     {
         if (!isset($this->subject->$name)) {
+            // @todo Accessing dynamic properties triggers an Error, not a TypeError
             throw new TypeError(sprintf(
                 "Field '%s' doesn't exist or is not accessible in mutation subject class '%s'",
                 $name,
@@ -73,6 +74,7 @@ abstract class Mutator implements \JsonSerializable
     public function __set(string $name, mixed $value): void
     {
         if (!isset($this->subject->$name)) {
+            // @todo Accessing dynamic properties triggers an Error, not a TypeError
             throw new TypeError(sprintf(
                 "Field '%s' doesn't exist or is not accessible in mutation subject class '%s'",
                 $name,
